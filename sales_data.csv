@@ -1,0 +1,12 @@
+Date,Product,Category,Revenue,Units
+05/01/2026,Laptop,Electronics,1200,2
+12/01/2026,Phone,Electronics,800,4
+18/01/2026,Tablet,Electronics,600,3
+03/02/2026,Laptop,Electronics,1500,2
+14/02/2026,Phone,Electronics,900,5
+20/02/2026,Tablet,Electronics,650,3
+01/03/2026,Laptop,Electronics,1300,2
+11/03/2026,Phone,Electronics,950,4
+15/03/2026,Tablet,Electronics,700,3
+21/03/2026,Laptop,Electronics,,1
+29/03/2026,Phone,Electronics,1000,
